@@ -2,7 +2,7 @@
 
 ## jEAP Parent
 
-Current Version: `41.45.0` ([Changelog](https://github.com/jeap-admin-ch/jeap-spring-boot-parent/blob/v41.45.0/CHANGELOG.md))
+Current Version: `41.45.1` ([Changelog](https://github.com/jeap-admin-ch/jeap-spring-boot-parent/blob/v41.45.1/CHANGELOG.md))
 
 ## jEAP Library Versions
 
@@ -20,7 +20,7 @@ Current Version: `41.45.0` ([Changelog](https://github.com/jeap-admin-ch/jeap-sp
 | jeap-opensearch-index-type | `1.69.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-opensearch-index-type/blob/v1.69.0/CHANGELOG.md) |
 | jeap-opensearch-searchitem-api | `3.37.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-opensearch-searchitem-api/blob/v3.37.0/CHANGELOG.md) |
 | jeap-reaction-observer | `11.41.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-reaction-observer/blob/v11.41.0/CHANGELOG.md) |
-| jeap-server-sent-events | `13.37.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-server-sent-events/blob/v13.37.0/CHANGELOG.md) |
+| jeap-server-sent-events | `13.37.1` | [Changelog](https://github.com/jeap-admin-ch/jeap-server-sent-events/blob/v13.37.1/CHANGELOG.md) |
 | jeap-spring-boot-config-aws-starter | `19.73.1` | [Changelog](https://github.com/jeap-admin-ch/jeap-spring-boot-config-aws-starter/blob/v19.73.1/CHANGELOG.md) |
 | jeap-spring-boot-db-migration-starter | `19.71.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-spring-boot-db-migration-starter/blob/v19.71.0/CHANGELOG.md) |
 | jeap-spring-boot-jwe-starter | `1.66.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-spring-boot-jwe-starter/blob/v1.66.0/CHANGELOG.md) |
@@ -50,7 +50,7 @@ Managed Versions of Spring dependencies:
 | jeap-bptest-orchestrator | `18.32.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-bptest-orchestrator/blob/v18.32.0/CHANGELOG.md) |
 | jeap-bptestagent-api | `10.24.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-bptestagent-api/blob/v10.24.0/CHANGELOG.md) |
 | jeap-deploymentlog-service | `16.31.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-deploymentlog-service/blob/v16.31.0/CHANGELOG.md) |
-| jeap-doc-service | `4.20.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-doc-service/blob/v4.20.0/CHANGELOG.md) |
+| jeap-doc-service | `4.22.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-doc-service/blob/v4.22.0/CHANGELOG.md) |
 | jeap-error-handling | `25.22.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-error-handling/blob/v25.22.0/CHANGELOG.md) |
 | jeap-governance-service | `11.3.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-governance-service/blob/v11.3.0/CHANGELOG.md) |
 | jeap-initializer | `10.26.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-initializer/blob/v10.26.0/CHANGELOG.md) |
@@ -59,7 +59,7 @@ Managed Versions of Spring dependencies:
 | jeap-oauth-mock-server | `11.22.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-oauth-mock-server/blob/v11.22.0/CHANGELOG.md) |
 | jeap-opensearch-index-writer-service | `8.0.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-opensearch-index-writer-service/blob/v8.0.0/CHANGELOG.md) |
 | jeap-process-archive-reader | `9.25.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-process-archive-reader/blob/v9.25.0/CHANGELOG.md) |
-| jeap-process-archive-service | `24.28.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-process-archive-service/blob/v24.28.0/CHANGELOG.md) |
+| jeap-process-archive-service | `24.29.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-process-archive-service/blob/v24.29.0/CHANGELOG.md) |
 | jeap-process-context-service | `28.29.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-process-context-service/blob/v28.29.0/CHANGELOG.md) |
 | jeap-reaction-observer-service | `12.28.0` | `41.44.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-reaction-observer-service/blob/v12.28.0/CHANGELOG.md) |
 
