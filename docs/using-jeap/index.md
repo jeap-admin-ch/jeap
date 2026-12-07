@@ -69,7 +69,7 @@ flowchart TD
   crypto["jeap-crypto"]
   messaging["jeap-messaging"]
   reaction["jeap-reaction-observer"]
-  dbmig["jeap-spring-boot-db-migration-starter"]
+  dbmig["jeap-spring-boot-db-rhos-starter"]
   otherlibs["jeap-library-..."]
 
   app["Application"]
