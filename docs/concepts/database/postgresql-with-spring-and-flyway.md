@@ -59,7 +59,7 @@ spring:
 
 References:
 
-- [http://www.h2database.com/html/features.html](http://www.h2database.com/html/features.html)
+- [https://www.h2database.com/html/features.html](https://www.h2database.com/html/features.html)
 
 ## Links
 
