@@ -80,6 +80,8 @@ jeap-oauth-mock-server                           = reusablems
 jeap-bptest-orchestrator                         = reusablems
 jeap-bptestagent-api                             = reusablems
 jeap-reaction-observer-service                   = reusablems
+jeap-context-service                             = reusablems
+jeap-mcp-service                                 = reusablems
 
 # --- Tooling & Registries --------------------------------------------------
 jeap-cli                                         = tool
@@ -96,3 +98,5 @@ jeap-message-type-registry                       = tool
 jeap-archive-type-registry                       = tool
 jeap-test-message-type-registry                  = tool
 jeap-devops-tools                                = tool
+jeap-agent-sandbox                               = tool
+jeap-agent-marketplace                           = tool

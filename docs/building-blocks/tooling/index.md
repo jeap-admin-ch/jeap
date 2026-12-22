@@ -1,8 +1,8 @@
 # Tooling & Registries
 
 Supporting building blocks that are not composed into an application at runtime: the jEAP
-CLI, DevOps and pipeline tooling, Maven plugins, migration recipes, and the message/archive
-type registries.
+CLI, DevOps and pipeline tooling, tooling for AI coding agents, Maven plugins, migration
+recipes, and the message/archive type registries.
 
 ## Tooling
 
@@ -12,6 +12,14 @@ type registries.
 | [jeap-devops-tools](https://jeap-admin-ch.github.io/docs/building-blocks/tooling/jeap-devops-tools/) | Supporting tools and documentation for developing, maintaining and operating jEAP-based applications (e.g. OAuth2 login from the command line). | [GitHub](https://github.com/jeap-admin-ch/jeap-devops-tools) |
 | [jeap-renovate-presets](https://jeap-admin-ch.github.io/docs/building-blocks/tooling/jeap-renovate-presets/) | Composable [Renovate](https://docs.renovatebot.com/) presets for jEAP-based projects, standardizing grouping, approval, versioning, changelog and automerge behaviour for Maven, Docker, npm and GitHub Actions dependencies. | [GitHub](https://github.com/jeap-admin-ch/jeap-renovate-presets) |
 | [jeap-python-pipeline-lib](https://jeap-admin-ch.github.io/docs/building-blocks/tooling/jeap-python-pipeline-lib/) | Reusable Python modules for CI/CD pipeline operations in a jEAP context (ECS deployment checks, Deployment Log, Pact, message contracts, test orchestration). | [GitHub](https://github.com/jeap-admin-ch/jeap-python-pipeline-lib) |
+| [jeap-frontend-license-checker](https://jeap-admin-ch.github.io/docs/building-blocks/tooling/jeap-frontend-license-checker/) | License compliance checker for the npm dependencies of frontend projects. | [GitHub](https://github.com/jeap-admin-ch/jeap-frontend-license-checker) |
+
+## AI agent tooling
+
+| Tool | Purpose | Source |
+|---|---|---|
+| [jeap-agent-marketplace](https://jeap-admin-ch.github.io/docs/building-blocks/tooling/jeap-agent-marketplace/) | Plugin marketplace for GitHub Copilot CLI, Claude Code, OpenAI Codex CLI and OpenCode: bundles the jEAP MCP server and skills that let a coding agent answer jEAP questions from the real codebase and automate tasks such as Spring Boot migrations. | [GitHub](https://github.com/jeap-admin-ch/jeap-agent-marketplace) |
+| [jeap-agent-sandbox](https://jeap-admin-ch.github.io/docs/building-blocks/tooling/jeap-agent-sandbox/) | Runs Codex, GitHub Copilot, Claude Code or OpenCode in an isolated, containerized development workspace on Linux (Eclipse Enclave) with configurable network access; the agent works on a copy of the project and hands back a patch to review. | [GitHub](https://github.com/jeap-admin-ch/jeap-agent-sandbox) |
 
 ## Maven plugins and extensions
 
