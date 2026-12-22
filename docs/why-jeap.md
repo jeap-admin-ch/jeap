@@ -26,7 +26,7 @@ is actually spent:
   [feature-flag-based releases](/docs/building-blocks/spring-boot-starters/jeap-spring-boot-starters/jeap-spring-boot-featureflag-starter)
   shorten the path from commit to production.
 - **AI-ready development.** The
-  [jEAP MCP server](https://jeap-admin-ch.github.io/docs/building-blocks/libraries/jeap-mcp-service/usage)
+  [jEAP MCP server](https://jeap-admin-ch.github.io/docs/building-blocks/reusable-microservices/jeap-mcp-service/usage)
   gives AI coding assistants access to jEAP documentation, source-code examples and
   current platform versions, grounding their answers and generated code in actual
   jEAP components and conventions rather than potentially outdated model knowledge.
