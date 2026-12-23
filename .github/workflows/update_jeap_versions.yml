@@ -36,7 +36,7 @@ jobs:
       JEAP_ORG: jeap-admin-ch
 
       PRODUCT_REPOSITORIES_JSON: >-
-        ["jeap-bptest-orchestrator","jeap-deploymentlog-service","jeap-doc-service","jeap-error-handling","jeap-message-contract-service","jeap-message-exchange-service","jeap-oauth-mock-server","jeap-opensearch-index-writer-service","jeap-process-context-service","jeap-process-archive-service","jeap-bptestagent-api","jeap-process-archive-reader","jeap-archrepo-service","jeap-initializer","jeap-reaction-observer-service","jeap-governance-service"]
+        ["jeap-bptest-orchestrator","jeap-context-service","jeap-deploymentlog-service","jeap-doc-service","jeap-error-handling","jeap-message-contract-service","jeap-message-exchange-service","jeap-oauth-mock-server","jeap-opensearch-index-writer-service","jeap-process-context-service","jeap-process-archive-service","jeap-bptestagent-api","jeap-process-archive-reader","jeap-archrepo-service","jeap-initializer","jeap-reaction-observer-service","jeap-governance-service"]
 
       SPRING_DEPENDENCIES_JSON: >-
         ["spring-boot","spring-cloud","spring-framework","spring-kafka","spring-security"]
