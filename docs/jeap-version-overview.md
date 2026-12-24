@@ -46,23 +46,23 @@ Managed Versions of Spring dependencies:
 
 | Component | Current Version | Required jEAP Parent Version | Changelog |
 | --- | --- | --- | --- |
-| jeap-archrepo-service | `21.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-archrepo-service/blob/v21.0.0/CHANGELOG.md) |
-| jeap-bptest-orchestrator | `23.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-bptest-orchestrator/blob/v23.0.0/CHANGELOG.md) |
-| jeap-bptestagent-api | `13.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-bptestagent-api/blob/v13.0.0/CHANGELOG.md) |
-| jeap-context-service | `3.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-context-service/blob/v3.0.0/CHANGELOG.md) |
+| jeap-archrepo-service | `21.1.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-archrepo-service/blob/v21.1.0/CHANGELOG.md) |
+| jeap-bptest-orchestrator | `24.0.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-bptest-orchestrator/blob/v24.0.0/CHANGELOG.md) |
+| jeap-bptestagent-api | `13.1.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-bptestagent-api/blob/v13.1.0/CHANGELOG.md) |
+| jeap-context-service | `3.1.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-context-service/blob/v3.1.0/CHANGELOG.md) |
 | jeap-deploymentlog-service | `20.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-deploymentlog-service/blob/v20.0.0/CHANGELOG.md) |
-| jeap-doc-service | `8.3.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-doc-service/blob/v8.3.0/CHANGELOG.md) |
+| jeap-doc-service | `8.4.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-doc-service/blob/v8.4.0/CHANGELOG.md) |
 | jeap-error-handling | `29.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-error-handling/blob/v29.0.0/CHANGELOG.md) |
-| jeap-governance-service | `14.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-governance-service/blob/v14.0.0/CHANGELOG.md) |
-| jeap-initializer | `14.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-initializer/blob/v14.0.0/CHANGELOG.md) |
-| jeap-message-contract-service | `16.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-message-contract-service/blob/v16.0.0/CHANGELOG.md) |
-| jeap-message-exchange-service | `19.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-message-exchange-service/blob/v19.0.0/CHANGELOG.md) |
-| jeap-oauth-mock-server | `14.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-oauth-mock-server/blob/v14.0.0/CHANGELOG.md) |
-| jeap-opensearch-index-writer-service | `11.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-opensearch-index-writer-service/blob/v11.0.0/CHANGELOG.md) |
-| jeap-process-archive-reader | `12.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-process-archive-reader/blob/v12.0.0/CHANGELOG.md) |
-| jeap-process-archive-service | `29.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-process-archive-service/blob/v29.0.0/CHANGELOG.md) |
+| jeap-governance-service | `14.1.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-governance-service/blob/v14.1.0/CHANGELOG.md) |
+| jeap-initializer | `14.1.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-initializer/blob/v14.1.0/CHANGELOG.md) |
+| jeap-message-contract-service | `16.1.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-message-contract-service/blob/v16.1.0/CHANGELOG.md) |
+| jeap-message-exchange-service | `19.1.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-message-exchange-service/blob/v19.1.0/CHANGELOG.md) |
+| jeap-oauth-mock-server | `14.1.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-oauth-mock-server/blob/v14.1.0/CHANGELOG.md) |
+| jeap-opensearch-index-writer-service | `11.1.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-opensearch-index-writer-service/blob/v11.1.0/CHANGELOG.md) |
+| jeap-process-archive-reader | `12.1.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-process-archive-reader/blob/v12.1.0/CHANGELOG.md) |
+| jeap-process-archive-service | `30.0.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-process-archive-service/blob/v30.0.0/CHANGELOG.md) |
 | jeap-process-context-service | `31.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-process-context-service/blob/v31.0.0/CHANGELOG.md) |
-| jeap-reaction-observer-service | `16.0.0` | `44.1.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-reaction-observer-service/blob/v16.0.0/CHANGELOG.md) |
+| jeap-reaction-observer-service | `16.1.0` | `44.2.0` | [Changelog](https://github.com/jeap-admin-ch/jeap-reaction-observer-service/blob/v16.1.0/CHANGELOG.md) |
 
 ## Managed 3rd Party Versions
 
